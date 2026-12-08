@@ -15,3 +15,4 @@ if length >= 4:
     print("Your generated password:", password)
 else:
     print("Password length must be at least 4.")
+    print("hello")
